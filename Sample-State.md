@@ -8,7 +8,8 @@
         id: 1,
         title: "Birds",
         description: "The wild birds of the safari",
-        is_direct: false,
+        is_direct: true,
+        is_private: false,
         creator_id: 3
       },
       2: {
@@ -16,13 +17,15 @@
         title: "Ouzi",
         description: "A design-first magazine like none other",
         is_direct: false,
+        is_private: false,
         creator_id: 1
       },
       3: {
         id: 3,
         title: "Secret Society",
         description: "",
-        is_direct: true,
+        is_direct: false,
+        is_private: true,
         creator_id: 2
       }
     },
@@ -49,17 +52,23 @@
         id: 4,
         body: "So our first issue has been launched, very proud of it. Does anyone know when we'll launch the next one?",
         author_id: 2,
-        channel_id: 1
+        channel_id: 2
       },
       5: {
         id: 5,
         body: "Probably by the end of quarter 2, we'd like to launch right before the summer comes around",
         author_id: 1,
-        channel_id: 1
+        channel_id: 2
       },
       6: {
         id: 6,
         body: "I think the theme will be images of one solid color per section. I'm on board!",
+        authorId: 3,
+        channel_id: 2
+      },
+      7: {
+        id: 7,
+        body: "Flamingoes are the best of them all, period.",
         authorId: 3,
         channel_id: 1
       }
