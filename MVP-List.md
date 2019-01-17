@@ -9,6 +9,7 @@
 ### 3. Live Chat(04/06/2018, 2 days)
 * Users can send messages
 * Users can view all messages
+* Messages should be displayed live for all participants
 
 ### 4. Channels (04/10/2018, 2 days)
 * Users can create, join, and leave channels
