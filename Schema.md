@@ -11,6 +11,19 @@
 * index on username, unique: true
 * index on session_token, unique: true
 
+# Channels
+| column name  | data type  |  details |
+|---|---|---|
+| id  |  integer |  not null, primary key |
+|  title |  string | not null  |
+| description  |  text |   |
+| is_direct  |  boolean | not null  |
+| is_private  |  boolean | not null  |
+| creator_id  | integer  | not null, indexed, foreign_key  |
+| created_at  |  datetime | not null  |
+| updated_at  |  datetime |  not null |
+* belongs_to User
+
 # Messages
 | column name  | data type  |  details |
 |---|---|---|
@@ -22,18 +35,6 @@
 | updated_at  |  datetime |  not null |
 * belongs_to User
 * belongs_to Channel
-
-# Channels
-| column name  | data type  |  details |
-|---|---|---|
-| id  |  integer |  not null, primary key |
-|  title |  string | not null  |
-| description  |  text |   |
-| is_direct  |  boolean | not null  |
-| creator_id  | integer  | not null, indexed, foreign_key  |
-| created_at  |  datetime | not null  |
-| updated_at  |  datetime |  not null |
-* belongs_to User
 
 # Subscriptions
 | column name  | data type  |  details |
