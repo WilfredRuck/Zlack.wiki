@@ -77,17 +77,20 @@
       1: {
         id: 1,
         username: "wizard98",
-        email: "test@gmail.com"
+        email: "test@gmail.com",
+        avatar: "wizard.jpg"
       },
       2: {
         id: 2,
         username: "wild0ne",
-        email: "testing123@aol.com"
+        email: "testing123@aol.com",
+        avatar: "wildbull.png"
       },
       3: {
         id: 3,
         username: "johndoe",
-        email: "johnny@msn.com"
+        email: "johnny@msn.com",
+        avatar: "snake.tif"
       }
     }
   },
