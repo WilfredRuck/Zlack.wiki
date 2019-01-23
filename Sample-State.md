@@ -94,7 +94,7 @@
         email: "testing123@aol.com",
         avatar: "wildbull.png",
         channel_ids: [1, 2, 3],
-        dm_ids: []
+        dm_ids: [1]
       },
       3: {
         id: 3,
@@ -102,7 +102,7 @@
         email: "johnny@msn.com",
         avatar: "snake.tif",
         channel_ids: [1, 2],
-        dm_ids: []
+        dm_ids: [1]
       }
     }
   },
