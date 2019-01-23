@@ -10,7 +10,9 @@
         description: "The wild birds of the safari",
         is_direct: true,
         is_private: false,
-        creator_id: 3
+        creator_id: 3,
+        member_ids: [3, 2],
+        message_ids: [2, 7]
       },
       2: {
         id: 2,
@@ -18,7 +20,9 @@
         description: "A design-first magazine like none other",
         is_direct: false,
         is_private: false,
-        creator_id: 1
+        creator_id: 1,
+        member_ids: [1, 2, 3],
+        message_ids: [4, 5, 6]
       },
       3: {
         id: 3,
@@ -26,7 +30,9 @@
         description: "",
         is_direct: false,
         is_private: true,
-        creator_id: 2
+        creator_id: 2,
+        member_ids: [2, 1],
+        message_ids: [1, 3]
       }
     },
     messages: {
@@ -78,19 +84,22 @@
         id: 1,
         username: "wizard98",
         email: "test@gmail.com",
-        avatar: "wizard.jpg"
+        avatar: "wizard.jpg",
+        channel_ids: [2, 3]
       },
       2: {
         id: 2,
         username: "wild0ne",
         email: "testing123@aol.com",
-        avatar: "wildbull.png"
+        avatar: "wildbull.png",
+        channel_ids: [1, 2, 3]
       },
       3: {
         id: 3,
         username: "johndoe",
         email: "johnny@msn.com",
-        avatar: "snake.tif"
+        avatar: "snake.tif",
+        channel_ids: [1, 2]
       }
     }
   },
