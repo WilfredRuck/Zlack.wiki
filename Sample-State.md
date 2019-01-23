@@ -85,21 +85,24 @@
         username: "wizard98",
         email: "test@gmail.com",
         avatar: "wizard.jpg",
-        channel_ids: [2, 3]
+        channel_ids: [2, 3],
+        dm_ids: []
       },
       2: {
         id: 2,
         username: "wild0ne",
         email: "testing123@aol.com",
         avatar: "wildbull.png",
-        channel_ids: [1, 2, 3]
+        channel_ids: [1, 2, 3],
+        dm_ids: []
       },
       3: {
         id: 3,
         username: "johndoe",
         email: "johnny@msn.com",
         avatar: "snake.tif",
-        channel_ids: [1, 2]
+        channel_ids: [1, 2],
+        dm_ids: []
       }
     }
   },
