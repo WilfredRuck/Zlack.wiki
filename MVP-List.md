@@ -31,4 +31,4 @@
 
 ### 7. Production README (02/01/2019, 0.5 days)
 
-### Bonus: Search messages, Notifications, Emojis
+### Bonus: Search messages, Notifications, Emojis, Gifs
