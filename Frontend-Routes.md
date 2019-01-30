@@ -20,7 +20,3 @@ The following routes, defined in `App`, besides login & signup, will render comp
   + `ChannelComponent`
   + `ChannelMessagesIndex`
     + `ChannelMessagesIndexItem`
-+ `/channels/new`
-  + `ChannelForm`
-+ `/channels/edit`
-  + `ChannelForm`
