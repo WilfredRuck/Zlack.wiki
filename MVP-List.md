@@ -23,11 +23,9 @@
 ### 5. Direct Message (01/31/2019, 1 day)
 * Users can send a DM to a single user
 * DMs can be seen on the sidebar
-* DMs are persisted even after deletion and retrieved if ever created again
 
 ### 6. Teams or multi-person DM (02/01/2019, 1 day)
 * Users can send a direct message to a group of people
-* DMs are persisted even after deletion and retrieved if ever created again
 
 ### 7. Production README (02/01/2019, 0.5 days)
 
